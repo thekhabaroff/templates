@@ -1,6 +1,6 @@
 <div align="center">
 
-# Web Templates
+# Templates
 
 ### Коллекция статических шаблонов сайтов и страниц-заглушек
 
